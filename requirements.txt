@@ -9,6 +9,6 @@ pandas
 pybind11
 ray
 tensordict<0.6
-transformers<4.48
-vllm<=0.6.3
+transformers>=4.55.2
+vllm==0.10.2
 wandb
